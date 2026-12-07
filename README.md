@@ -19,7 +19,7 @@
 
 <!-- 🔴 LIVE: auto-updated hourly by GitHub Actions (Mumbai time + real weather) -->
 <!-- START:LIVE -->
-> ☀️ **Good morning from Mumbai** &nbsp;·&nbsp; ☀️ 25°C, clear skies &nbsp;·&nbsp; 🕐 08:31 AM IST
+> 🌆 **Good evening from Mumbai** &nbsp;·&nbsp; 🌙 27°C, clear skies &nbsp;·&nbsp; 🕐 08:16 PM IST
 <!-- END:LIVE -->
 
 <!-- START:COUNTERS -->
