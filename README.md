@@ -19,7 +19,7 @@
 
 <!-- 🔴 LIVE: auto-updated hourly by GitHub Actions (Mumbai time + real weather) -->
 <!-- START:LIVE -->
-> 🌤️ **Good afternoon from Mumbai** &nbsp;·&nbsp; ☁️ 34°C, cloudy skies &nbsp;·&nbsp; 🕐 01:10 PM IST
+> 🌆 **Good evening from Mumbai** &nbsp;·&nbsp; ☁️ 27°C, cloudy skies &nbsp;·&nbsp; 🕐 07:37 PM IST
 <!-- END:LIVE -->
 
 <!-- START:COUNTERS -->
