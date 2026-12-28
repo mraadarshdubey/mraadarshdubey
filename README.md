@@ -19,11 +19,11 @@
 
 <!-- 🔴 LIVE: auto-updated hourly by GitHub Actions (Mumbai time + real weather) -->
 <!-- START:LIVE -->
-> 🌤️ **Good afternoon from Mumbai** &nbsp;·&nbsp; ☀️ 28°C, clear skies &nbsp;·&nbsp; 🕐 01:17 PM IST
+> 🌙 **Burning the midnight oil** &nbsp;·&nbsp; 🌙 22°C, clear skies &nbsp;·&nbsp; 🕐 12:09 AM IST
 <!-- END:LIVE -->
 
 <!-- START:COUNTERS -->
-`⏳ 1,457 days shipping` &nbsp; `☕ 2,914 cups of chai` &nbsp; `📍 Mumbai, IN` &nbsp; `🚀 always building`
+`⏳ 1,458 days shipping` &nbsp; `☕ 2,916 cups of chai` &nbsp; `📍 Mumbai, IN` &nbsp; `🚀 always building`
 <!-- END:COUNTERS -->
 
 </div>
@@ -218,7 +218,7 @@ class AdarshDubey(AIDeveloper, FullStackEngineer):
 <div align="center">
 
 <!-- START:AI_THOUGHT -->
-> *"Prompt engineering is temporary; system design is forever."*
+> *"Vector search finds neighbours — you still decide who's family."*
 >
 > <sub>💡 curated · refreshes daily</sub>
 <!-- END:AI_THOUGHT -->
