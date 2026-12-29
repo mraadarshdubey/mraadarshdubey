@@ -22,7 +22,7 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?palette=github-dark
+          outputs: dist/snake.svg?color_snake=%23E9C46A&color_dots=%230B0B14,%231A2142,%233B4A8F,%236E8BFF,%23B689FF
 
 
       - name: push snake.svg to the output branch

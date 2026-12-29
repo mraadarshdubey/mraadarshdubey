@@ -14,15 +14,11 @@
 
 &nbsp;
 
-[![Website](https://img.shields.io/badge/adarshdubey.in-0B0B14?style=flat-square&logo=safari&logoColor=6E8BFF&labelColor=0B0B14)](https://adarshdubey.in)
-[![Kaxon](https://img.shields.io/badge/Kaxon_Technologies-0B0B14?style=flat-square&logo=rocket&logoColor=B689FF&labelColor=0B0B14)](https://kaxon.in)
-[![Email](https://img.shields.io/badge/mraadarshdubey@gmail.com-0B0B14?style=flat-square&logo=gmail&logoColor=E9C46A&labelColor=0B0B14)](mailto:mraadarshdubey@gmail.com)
-[![Followers](https://img.shields.io/github/followers/mraadarshdubey?style=flat-square&label=followers&color=0B0B14&labelColor=0B0B14)](https://github.com/mraadarshdubey?tab=followers)
-![Views](https://komarev.com/ghpvc/?username=mraadarshdubey&style=flat-square&color=0B0B14&label=profile+views)
+<a href="https://adarshdubey.in"><img src="https://img.shields.io/badge/adarshdubey.in-0B0B14?style=flat-square&logo=safari&logoColor=6E8BFF&labelColor=0B0B14" alt="website" /></a> <a href="https://kaxon.in"><img src="https://img.shields.io/badge/Kaxon_Technologies-0B0B14?style=flat-square&logo=rocket&logoColor=B689FF&labelColor=0B0B14" alt="kaxon" /></a> <a href="mailto:mraadarshdubey@gmail.com"><img src="https://img.shields.io/badge/mraadarshdubey@gmail.com-0B0B14?style=flat-square&logo=gmail&logoColor=E9C46A&labelColor=0B0B14" alt="email" /></a> <a href="https://github.com/mraadarshdubey?tab=followers"><img src="https://img.shields.io/github/followers/mraadarshdubey?style=flat-square&label=followers&color=0B0B14&labelColor=0B0B14" alt="followers" /></a> <img src="https://komarev.com/ghpvc/?username=mraadarshdubey&style=flat-square&color=0B0B14&label=profile+views" alt="profile views" />
 
 <!-- auto-updated hourly by GitHub Actions — real Mumbai time + weather -->
 <!-- START:LIVE -->
-`🌤️ Good afternoon from Mumbai` &nbsp; `☀️ 29°C · clear skies` &nbsp; `🕐 03:17 PM IST` &nbsp; `🟢 open to work`
+`🌤️ Good afternoon from Mumbai` &nbsp; `☀️ 29°C · clear skies` &nbsp; `🕐 03:23 PM IST` &nbsp; `🟢 open to work`
 <!-- END:LIVE -->
 
 </div>
@@ -81,7 +77,7 @@ automation, custom software and digital products for Indian businesses.
 
 ## ▍What I Do
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
     <td align="center" width="25%"><br><b>AI Engineering</b><br/><sub>LLM apps · RAG · agents<br/>on-device ML · evals</sub><br><br></td>
     <td align="center" width="25%"><br><b>Product Web</b><br/><sub>React · Next.js · 3D<br/>motion-led interfaces</sub><br><br></td>
@@ -97,19 +93,14 @@ automation, custom software and digital products for Indian businesses.
 <div align="center">
 
 <sub><b>AI &amp; DATA</b></sub><br>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi&theme=dark" height="44" alt="AI stack" />
-&nbsp;
-<img src="https://img.shields.io/badge/Claude-0B0B14?style=flat-square&logo=anthropic&logoColor=D97757&labelColor=0B0B14" alt="Claude" />
-<img src="https://img.shields.io/badge/OpenAI-0B0B14?style=flat-square&logo=openai&logoColor=ffffff&labelColor=0B0B14" alt="OpenAI" />
-<img src="https://img.shields.io/badge/LangChain-0B0B14?style=flat-square&logo=langchain&logoColor=6E8BFF&labelColor=0B0B14" alt="LangChain" />
-<img src="https://img.shields.io/badge/RAG_%26_Agents-0B0B14?style=flat-square&logo=databricks&logoColor=B689FF&labelColor=0B0B14" alt="RAG and agents" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi&theme=dark" height="44" alt="AI stack" /> &nbsp; <img src="https://img.shields.io/badge/Claude-0B0B14?style=flat-square&logo=anthropic&logoColor=D97757&labelColor=0B0B14" alt="Claude" /> <img src="https://img.shields.io/badge/OpenAI-0B0B14?style=flat-square&logo=openai&logoColor=ffffff&labelColor=0B0B14" alt="OpenAI" /> <img src="https://img.shields.io/badge/LangChain-0B0B14?style=flat-square&logo=langchain&logoColor=6E8BFF&labelColor=0B0B14" alt="LangChain" /> <img src="https://img.shields.io/badge/RAG_%26_Agents-0B0B14?style=flat-square&logo=databricks&logoColor=B689FF&labelColor=0B0B14" alt="RAG and agents" />
 
-<br><br>
+<br>
 
 <sub><b>FRONTEND &amp; MOTION</b></sub><br>
 <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,threejs,vite,figma&theme=dark" height="44" alt="frontend stack" />
 
-<br><br>
+<br>
 
 <sub><b>BACKEND, MOBILE &amp; INFRA</b></sub><br>
 <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,kotlin,mongodb,mysql,postgres,docker,linux,git,vercel&theme=dark" height="44" alt="backend stack" />
@@ -128,7 +119,7 @@ automation, custom software and digital products for Indian businesses.
 
 <br><br>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mraadarshdubey&theme=github-compact&hide_border=true&bg_color=0B0B14&color=C7CBE0&line=6E8BFF&point=B689FF&area=true&area_color=6E8BFF&radius=10" alt="contribution activity" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mraadarshdubey&custom_title=Contribution%20Activity%20%E2%80%94%20last%2031%20days&bg_color=0B0B14&color=8E95B5&title_color=E7E9F5&line=6E8BFF&point=B689FF&area=true&area_color=6E8BFF&hide_border=true&radius=14" alt="contribution activity" />
 
 <img width="100%" src="https://raw.githubusercontent.com/mraadarshdubey/mraadarshdubey/output/snake.svg" alt="contribution snake" />
 
@@ -142,11 +133,7 @@ automation, custom software and digital products for Indian businesses.
 
 Open to **freelance builds, product collaborations and AI engineering work**.
 
-<a href="mailto:mraadarshdubey@gmail.com"><img src="https://img.shields.io/badge/Email-0B0B14?style=for-the-badge&logo=gmail&logoColor=E9C46A&labelColor=0B0B14" alt="email" /></a>
-<a href="https://adarshdubey.in"><img src="https://img.shields.io/badge/Portfolio-0B0B14?style=for-the-badge&logo=safari&logoColor=6E8BFF&labelColor=0B0B14" alt="portfolio" /></a>
-<a href="https://kaxon.in"><img src="https://img.shields.io/badge/Kaxon-0B0B14?style=for-the-badge&logo=rocket&logoColor=B689FF&labelColor=0B0B14" alt="kaxon" /></a>
-<a href="https://t.me/mrr_shadow"><img src="https://img.shields.io/badge/Telegram-0B0B14?style=for-the-badge&logo=telegram&logoColor=2CA5E0&labelColor=0B0B14" alt="telegram" /></a>
-<a href="https://www.instagram.com/mr.aadarshdubey/"><img src="https://img.shields.io/badge/Instagram-0B0B14?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=0B0B14" alt="instagram" /></a>
+<a href="mailto:mraadarshdubey@gmail.com"><img src="https://img.shields.io/badge/Email-0B0B14?style=for-the-badge&logo=gmail&logoColor=E9C46A&labelColor=0B0B14" alt="email" /></a> <a href="https://adarshdubey.in"><img src="https://img.shields.io/badge/Portfolio-0B0B14?style=for-the-badge&logo=safari&logoColor=6E8BFF&labelColor=0B0B14" alt="portfolio" /></a> <a href="https://kaxon.in"><img src="https://img.shields.io/badge/Kaxon-0B0B14?style=for-the-badge&logo=rocket&logoColor=B689FF&labelColor=0B0B14" alt="kaxon" /></a> <a href="https://t.me/mrr_shadow"><img src="https://img.shields.io/badge/Telegram-0B0B14?style=for-the-badge&logo=telegram&logoColor=2CA5E0&labelColor=0B0B14" alt="telegram" /></a> <a href="https://www.instagram.com/mr.aadarshdubey/"><img src="https://img.shields.io/badge/Instagram-0B0B14?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=0B0B14" alt="instagram" /></a>
 
 </div>
 
