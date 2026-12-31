@@ -18,7 +18,7 @@
 
 <!-- auto-updated hourly by GitHub Actions — real Mumbai time + weather -->
 <!-- START:LIVE -->
-`🌙 Working late in Mumbai` &nbsp; `🌙 24°C · clear skies` &nbsp; `🕐 03:20 AM IST` &nbsp; `🟢 open to work`
+`☀️ Good morning from Mumbai` &nbsp; `☀️ 23°C · clear skies` &nbsp; `🕐 07:42 AM IST` &nbsp; `🟢 open to work`
 <!-- END:LIVE -->
 
 </div>
